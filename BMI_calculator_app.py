@@ -11,4 +11,4 @@ if st.button("Calculate BMI"):
         result = BMI_calculator(height, weight)
         st.success(result)
     else:
-        st.warning("Height and weight must be grater than 0")
+        st.warning("Height and weight must be greater than 0")
